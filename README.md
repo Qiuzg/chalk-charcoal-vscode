@@ -2,6 +2,10 @@
 
 **Flat, paper-clean light and near-black dark themes for Visual Studio Code — with adaptive line icons and an optional minimal layout preset.**
 
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/Qiuzg.chalk-charcoal?label=marketplace&color=8454D4)](https://marketplace.visualstudio.com/items?itemName=Qiuzg.chalk-charcoal)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/Qiuzg.chalk-charcoal)](https://marketplace.visualstudio.com/items?itemName=Qiuzg.chalk-charcoal)
+[![License: MIT](https://img.shields.io/badge/license-MIT-8454D4.svg)](./LICENSE)
+
 ![Chalk Light preview](./docs/preview-light.png)
 
 ![Charcoal Dark preview](./docs/preview-dark.png)
@@ -32,7 +36,13 @@
 
 ### Install
 
-**From Releases (recommended)**
+**From the VS Code Marketplace (recommended)**
+
+- In VS Code: open the **Extensions** view (`Cmd/Ctrl+Shift+X`), search for **Chalk & Charcoal**, and click **Install**
+- Or run: `code --install-extension Qiuzg.chalk-charcoal`
+- Or open: https://marketplace.visualstudio.com/items?itemName=Qiuzg.chalk-charcoal
+
+**From GitHub Releases (manual VSIX)**
 
 Download `chalk-charcoal-1.0.0.vsix` from the [Releases](../../releases) page, then either:
 
@@ -170,6 +180,14 @@ code --install-extension chalk-charcoal-1.0.0.vsix
 - 状态栏同样去掉蓝色 SSH 徽章（改为底色 + 次级灰色文字）；面板与编辑器之间仅保留一条发丝线。
 
 ### 安装
+
+**方式一：VS Code Marketplace（推荐）**
+
+- 在 VS Code 打开扩展面板（`Cmd/Ctrl+Shift+X`），搜索 **Chalk & Charcoal** 点击安装
+- 或命令行：`code --install-extension Qiuzg.chalk-charcoal`
+- 或打开：https://marketplace.visualstudio.com/items?itemName=Qiuzg.chalk-charcoal
+
+**方式二：从 GitHub Releases 手动安装 VSIX**
 
 1. 从 [Releases](../../releases) 下载 `chalk-charcoal-1.0.0.vsix`，然后：
    ```bash
