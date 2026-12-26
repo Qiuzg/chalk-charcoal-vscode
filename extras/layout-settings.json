@@ -1,0 +1,19 @@
+{
+  "workbench.colorTheme": "Chalk Light",
+  "workbench.iconTheme": "chalk-icons",
+  "workbench.experimental.modernUI": false,
+  "workbench.shadows": false,
+  "window.commandCenter": false,
+  "workbench.layoutControl.enabled": false,
+  "workbench.activityBar.location": "default",
+  "workbench.activityBar.compact": true,
+  "workbench.fontAliasing": "antialiased",
+  "window.zoomLevel": -0.5,
+  "workbench.tips.enabled": false,
+  "workbench.startupEditor": "none",
+  "workbench.tree.renderIndentGuides": "none",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.view.alwaysShowHeaderActions": false,
+  "explorer.decorations.colors": false,
+  "explorer.decorations.badges": false
+}

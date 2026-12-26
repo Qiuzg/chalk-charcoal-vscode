@@ -1,0 +1,60 @@
+{
+  "name": "chalk-charcoal",
+  "displayName": "Chalk & Charcoal",
+  "description": "Flat, paper-clean light (Chalk Light) and near-black dark (Charcoal Dark) themes for VS Code, with adaptive original line icons (Chalk Icons).",
+  "version": "1.0.0",
+  "publisher": "Qiuzg",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "black",
+    "minimal",
+    "flat",
+    "white",
+    "clean",
+    "icon-theme",
+    "chalk",
+    "charcoal"
+  ],
+  "galleryBanner": {
+    "color": "#101114",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Qiuzg/chalk-charcoal-vscode.git"
+  },
+  "homepage": "https://github.com/Qiuzg/chalk-charcoal-vscode#readme",
+  "bugs": {
+    "url": "https://github.com/Qiuzg/chalk-charcoal-vscode/issues"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Chalk Light",
+        "uiTheme": "vs",
+        "path": "./themes/chalk-light-color-theme.json"
+      },
+      {
+        "label": "Charcoal Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/charcoal-dark-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "chalk-icons",
+        "label": "Chalk Icons",
+        "path": "./icons/icon-theme.json"
+      }
+    ]
+  }
+}
