@@ -2,6 +2,7 @@
 .github/**
 .vscode/**
 extras/**
+install.sh
 *.vsix
 **/.DS_Store
 **/*.log
