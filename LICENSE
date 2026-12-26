@@ -19,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----------------------------------------------------------------------------
-Third-party attributions
-
-- Syntax highlighting rules (tokenColors) are adapted from "GitHub Theme" for
-  Visual Studio Code (https://github.com/primer/github-vscode-theme),
-  Copyright GitHub, Inc., licensed under the MIT License.
-- The base color key coverage is derived from the built-in VS Code
-  "Light Modern" / "Light 2026" / "Dark Modern" / "Dark 2026" themes
-  (https://github.com/microsoft/vscode), Copyright Microsoft Corporation,
-  licensed under the MIT License.
-- All icons in icons/ are original works drawn for this project.

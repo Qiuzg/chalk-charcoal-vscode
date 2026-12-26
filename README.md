@@ -144,7 +144,7 @@ code --install-extension chalk-charcoal-1.0.0.vsix
 
 ### Credits & license
 
-[MIT](./LICENSE) © 2026 Qiuzg
+[MIT](./LICENSE) © 2026 Qiuzg — see also [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
 
 - Syntax `tokenColors` adapted from [GitHub Theme for VS Code](https://github.com/primer/github-vscode-theme) (Light / Dark Default), MIT.
 - Base color key coverage derived from VS Code's built-in Light Modern / Light 2026 / Dark Modern / Dark 2026 themes, MIT.
@@ -260,7 +260,7 @@ code --install-extension chalk-charcoal-1.0.0.vsix
 
 ### 许可与致谢
 
-[MIT](./LICENSE) © 2026 Qiuzg
+[MIT](./LICENSE) © 2026 Qiuzg，第三方归属见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
 
 - 浅色 / 深色语法高亮 `tokenColors` 分别改自 [GitHub Theme for VS Code](https://github.com/primer/github-vscode-theme) 的 Light 与 Dark Default（MIT）。
 - 基础颜色键集合来自 VS Code 内置的 Light Modern / Light 2026 / Dark Modern / Dark 2026 主题（MIT），并统一重配为两套主题的色板。
